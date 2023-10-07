@@ -1,6 +1,6 @@
 ### # Welcome to the flask_school wiki!
 
-# FLASK SCHOOL
+# Open School Framework (OSF)
 
 A Flask School compões a criação de um framework com templates usando Flask
 voltado para a construção de portais de ensino na modalidade opensource
